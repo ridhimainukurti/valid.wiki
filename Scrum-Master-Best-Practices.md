@@ -1,5 +1,5 @@
 What are your Scrum Board likes/challenges?
-The Scrum Board has been helpful for organizing and checking whether or not our teammates have completed their 
+The Scrum Board has been helpful for organizing and checking whether or not our teammates have completed their code and how much more they have left. If they haven't updated it, then we can know to ask if they need help or if there is anything else going on that we can help with to get our weekly exercises and PBL done.
   
 What are Friday/Monday Delivery likes/challenges?
 
