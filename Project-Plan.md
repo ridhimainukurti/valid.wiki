@@ -6,3 +6,8 @@ TutorVUE:
     * See tutors
     * Fill out form for tutoring times
     * Accounts for tutors and tutees 
+    * have a list of all the tutors and tutees 
+    * some sort of chat-like or reply feature 
+    * school schedule that changes everyday highlighting tutorial times 
+    * 
+    * 
